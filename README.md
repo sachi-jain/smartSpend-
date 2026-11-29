@@ -77,4 +77,4 @@ Choose **4**, enter `2026-11`, and the monthly summary shows `food: $10.00` and 
 
 ## Demo
 
-Add the public link to your 3–4 minute video here after recording.
+[Watch the SmartSpend project walkthrough](https://youtu.be/xMS6ntPOCnI).
